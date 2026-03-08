@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="DocumentProcessor.Api/DocumentProcessor.Api.csproj" />
+  <Project Path="DocumentProcessor.Core/DocumentProcessor.Core.csproj" />
+  <Project Path="DocumentProcessor.Worker/DocumentProcessor.Worker.csproj" />
+</Solution>
